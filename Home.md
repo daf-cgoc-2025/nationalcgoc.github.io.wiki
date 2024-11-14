@@ -1,6 +1,6 @@
 # Welcome team, to the nationalcgoc.github.io wiki!
 
-First, Thank you! 😊 for your time in making the DAF CGOC website better and to keep it updated and accurate.
+## First, Thank you! 😊 for your time in making the DAF CGOC website better and to keep it updated and accurate.
 
 
 ## Next, Watch these videos for a good intro to git & github
