@@ -11,24 +11,24 @@
 
 ### The workflow of our team will be as follows:
 
-1. - Go to the [DAF CGOC web development project](https://github.com/orgs/daf-cgoc-2025/projects/2) Kanban view for the best place to begin
+1. Go to the [DAF CGOC web development project](https://github.com/orgs/daf-cgoc-2025/projects/2) Kanban view for the best place to begin
 
 ![image](https://github.com/user-attachments/assets/e9b6ea77-9ab7-4fe4-bf4d-ad087e4b00aa)
 
 - From here you will be able to view and accept tasks that need to be accomplished located in the **Ready** bucket. 
-2. - Choose a task that you will be able to accomplish
-3. - Clone the daf-cgoc-2025 [DAF CGOC repo](https://github.com/daf-cgoc-2025/nationalcgoc.github.io) if not done so already.
+2. Choose a task that you will be able to accomplish and assign yourself to that task then move it to the in progress bucket.
+3. Clone the daf-cgoc-2025 [DAF CGOC repo](https://github.com/daf-cgoc-2025/nationalcgoc.github.io) if not done so already.
 - This repository will act as our development branch (See the reference image below from the [gitflow](https://www.youtube.com/watch?v=1SXpE08hvGs) video, the development branch is the blue line)
 
 ![image](https://github.com/user-attachments/assets/61d584cc-7430-420b-9ef9-4354cbf0ebe8)
 
-4. - Once you have a task and the repo has been cloned to your local machine create a "feature" branch (green line in the reference image above) with your name and the task's issue number. For example:
+4. Once you have a task and the repo has been cloned to your local machine create a "feature" branch (green line in the reference image above) with your name and the task's issue number. For example:
 
 `git checkout -b detnos-1` 
 
-would be the command to create a suitable branch title to work issue #1 to update the tech director information on the website.
+would be the command to create a suitable branch title to work issue #1 (updating tech director information).
 
-5. - Lastly, when you have accomplished the task push it back to the remote repository and close out the issue with detailed notes.
+5. Lastly, when you have accomplished the task push it back to the remote repository and close out the issue with detailed notes.
 
 The below commands are good to run when ready to push to the remote repository
 
