@@ -39,7 +39,7 @@ git status
 git commit -m "message goes here"
 git push origin detnos-1
 ```
-_The last line in the code block has the name of the branch after the word 'origin'. I have used the example I gave previously._
+_The last line in the code block creates a branch in github, the name of the branch will be whatever you put after the word 'origin'. I have used the example I gave previously which is the same name of the branch I made on my local machine when working the code._
 
 - Doing this will allow me to review the code and merge from your "feature" branch into the master branch.
 
