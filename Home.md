@@ -41,8 +41,6 @@ git push origin detnos-1
 ```
 _The last line in the code block has the name of the branch after the word 'origin'. I have used the example I gave previously._
 
-use [this link](https://github.com/daf-cgoc-2025/nationalcgoc.github.io/issues) to see all issues for this repo.
-
 - Doing this will allow me to review the code and merge from your "feature" branch into the master branch.
 
 ### some things to consider when working in a team:
@@ -52,3 +50,4 @@ use [this link](https://github.com/daf-cgoc-2025/nationalcgoc.github.io/issues) 
 - Speak up if you have ideas for improvement or ways to make the process more efficient. Communication is key.
 
 For any questions or clarification needed on the above please reach out to me. I can update this page to make it more clear.
+use [this link](https://github.com/daf-cgoc-2025/nationalcgoc.github.io/issues) to see all issues for this repo.
