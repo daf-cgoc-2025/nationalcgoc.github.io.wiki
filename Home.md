@@ -28,7 +28,7 @@
 
 would be the command to create a suitable branch title to work issue #1 (updating tech director information).
 
-5. Lastly, when you have accomplished the task push it back to the remote repository and put the issue in the review bucket with detailed notes.
+5. Lastly, when you have accomplished the task push it back to the remote repository and put the issue in the **review** bucket with detailed notes.
 
 The below commands are good to run when ready to push to the remote repository
 
