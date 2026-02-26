@@ -39,7 +39,7 @@ git status
 git commit -m "message goes here"
 git push origin sub-navigation
 ```
-_The last line in the above code block creates a branch in the github remote repository, the name of the branch will be whatever you put after the word 'origin'. I have used the example I gave previously which is the same name of the branch I made on my local machine when working the code._
+_The last line in the above code block creates a branch in the GitHub remote repository, the name of the branch will be whatever you put after the word 'origin'. I have used the example I gave previously which is the same name of the branch I made on my local machine when working the code._
 
 - Doing this will allow for good communication so that the code review goes smooth for your "feature" to be merged into the master branch.
 
